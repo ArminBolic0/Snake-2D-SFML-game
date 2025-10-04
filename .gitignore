@@ -1,0 +1,24 @@
+﻿# Visual Studio build files
+.vs/
+x64/
+Debug/
+Release/
+*.VC.db
+*.ipch
+*.pdb
+*.obj
+*.exe
+*.dll
+*.log
+*.user
+*.opensdf
+*.sdf
+*.db
+
+# CMake build dirs
+build/
+cmake-build-*/
+
+# OS-specific
+.DS_Store
+Thumbs.db
